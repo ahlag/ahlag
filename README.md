@@ -3,9 +3,7 @@
 
 💼 I'm Chang Yong Lik, a Software Engineer based in Tokyo, working on AI and search.
 
-🎓 I studied at The University of Tokyo.
-
-🧩 I keep my problem-solving sharp with LeetCode/NeetCode, AtCoder, and TensorTonic.
+🧩 I keep my problem-solving sharp with LeetCode/NeetCode and Kaggle.
 
 📚 In my downtime, I love reading about finance and programming, and I enjoy building web apps for fun.
 
@@ -14,8 +12,6 @@
 🌐 Originally from Malaysia 🇲🇾, I've been living in Tokyo, Japan 🇯🇵 since junior high school.
 
 💮 I'm multilingual, speaking English, Mandarin, Cantonese, Japanese, and Malay, and I'm actively brushing up on my languages.
-
-FYI, I do not endorse any Machine Learning and Software Engineering bootcamps.
 
 ## 🛠️ Skills
 
@@ -76,7 +72,7 @@ FYI, I do not endorse any Machine Learning and Software Engineering bootcamps.
 
 ## 🕹️ Current Interests
 - LLM agents & RAG
-- Vector / hybrid search (especially for CJK languages)
+- Vector / hybrid search
 - On-device ML
 - Open-source contribution
 - Kaggle
