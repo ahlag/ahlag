@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hi, I'm Chang Yong Lik <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/25.gif" height="40" alt="Pikachu">
+# Hi, I'm Chang Yong Lik <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/25.gif" height="40" alt="Pikachu">
 
 **Software engineer in Tokyo**
 
