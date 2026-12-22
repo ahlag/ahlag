@@ -1,8 +1,8 @@
 <div align="center">
 
-# 👋 Hi, I'm Chang Yong Lik
+# 👋 Hi, I'm Chang Yong Lik <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/25.gif" height="40" alt="Pikachu">
 
-**Software engineer in Tokyo 🐭⚡**
+**Software engineer in Tokyo**
 
 LLM inference · Search · Deep learning framework numerics
 
@@ -20,13 +20,13 @@ I spend most of my open-source time making models run faster and search return t
 
 ### ⚡ LLM inference
 
-- 🍎 **[vllm-metal](https://github.com/vllm-project/vllm-metal)**: serving on Apple Silicon. Ran MoE experts on PyTorch MPS with `grouped_mm` and removed a per-layer GPU wait (#1667), which took Granite decode from 89 to 156 tok/s.
+- 🍎 **[vllm-metal](https://github.com/vllm-project/vllm-metal)**: serving on Apple Silicon.
 - 🈶 **Speculative decoding for CJK**: an EAGLE-3 head for Qwen3-8B extended to Traditional Chinese ([model](https://huggingface.co/lik93/Qwen3-8B-eagle3-multilingual-zh-hant)), with an RFC in vLLM for training-language metadata.
 
 ### 🔎 Search
 
 - 🧭 **[OpenSearch](https://github.com/opensearch-project/OpenSearch)**, **[neural-search](https://github.com/opensearch-project/neural-search)**, **[k-NN](https://github.com/opensearch-project/k-NN)**, **[ml-commons](https://github.com/opensearch-project/ml-commons)**: correctness fixes in hybrid query, vector search and CJK text handling.
-- 🪶 **[Lucene](https://github.com/apache/lucene)**: independent iterators for sparse `KnnVectorValues` (#17071).
+- 🪶 **[Lucene](https://github.com/apache/lucene)**: independent iterators for sparse `KnnVectorValues`.
 - 🖍️ **[ja-highlighter](https://github.com/ahlag/ja-highlighter)**: a sentence highlighter model for Japanese, Chinese and English.
 
 ### 🧮 Framework numerics
