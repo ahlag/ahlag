@@ -27,7 +27,6 @@ I spend most of my open-source time making models run faster and search return t
 
 - 🧭 **[OpenSearch](https://github.com/opensearch-project/OpenSearch)**, **[neural-search](https://github.com/opensearch-project/neural-search)**, **[k-NN](https://github.com/opensearch-project/k-NN)**, **[ml-commons](https://github.com/opensearch-project/ml-commons)**: correctness fixes in hybrid query, vector search and CJK text handling.
 - 🪶 **[Lucene](https://github.com/apache/lucene)**: independent iterators for sparse `KnnVectorValues`.
-- 🖍️ **[ja-highlighter](https://github.com/ahlag/ja-highlighter)**: a sentence highlighter model for Japanese, Chinese and English.
 
 ### 🧮 Framework numerics
 
