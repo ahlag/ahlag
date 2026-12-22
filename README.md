@@ -20,7 +20,7 @@ I spend most of my open-source time making models run faster and search return t
 
 ### ⚡ LLM inference
 
-- 🍎 **[vllm-metal](https://github.com/vllm-project/vllm-metal)**: serving on Apple Silicon. Ran MoE experts on PyTorch MPS with `grouped_mm` (#1660, #1665) and removed a per-layer GPU wait (#1667), which took Granite decode from 89 to 156 tok/s.
+- 🍎 **[vllm-metal](https://github.com/vllm-project/vllm-metal)**: serving on Apple Silicon. Ran MoE experts on PyTorch MPS with `grouped_mm` and removed a per-layer GPU wait (#1667), which took Granite decode from 89 to 156 tok/s.
 - 🈶 **Speculative decoding for CJK**: an EAGLE-3 head for Qwen3-8B extended to Traditional Chinese ([model](https://huggingface.co/lik93/Qwen3-8B-eagle3-multilingual-zh-hant)), with an RFC in vLLM for training-language metadata.
 
 ### 🔎 Search
