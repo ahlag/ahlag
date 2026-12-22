@@ -20,7 +20,7 @@ I build and optimize ML systems, with a particular interest in inference perform
 
 ### ⚡ LLM inference
 
-- **[vLLM Metal](https://github.com/vllm-project/vllm-metal)**: Implemented MoE execution on PyTorch MPS and made Granite MoE decoding 31 to 75% faster on Apple Silicon. [Backend](https://github.com/vllm-project/vllm-metal/pull/1660) · [Grouped GEMM](https://github.com/vllm-project/vllm-metal/pull/1665) · [GPU synchronization](https://github.com/vllm-project/vllm-metal/pull/1667)
+- **[vLLM Metal](https://github.com/vllm-project/vllm-metal)**: Implemented MoE execution on PyTorch MPS and made Granite MoE decoding 31 to 75% faster on Apple Silicon.
 - **Speculative decoding**: Extended an EAGLE-3 draft head for Qwen3-8B to support Traditional Chinese. [Model](https://huggingface.co/lik93/Qwen3-8B-eagle3-multilingual-zh-hant)
 
 ### 🔎 Search & retrieval
