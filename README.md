@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Chang Yong Lik
 
-**ML engineer in Tokyo 🗼**
+**Software engineer in Tokyo 🐭⚡**
 
 LLM inference · Search · Deep learning framework numerics
 
