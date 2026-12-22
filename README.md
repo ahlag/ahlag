@@ -25,12 +25,12 @@ I build and optimize ML systems, with a particular interest in inference perform
 
 ### 🔎 Search & retrieval
 
-- **[Apache Lucene](https://github.com/apache/lucene)**: Fixed shared iterator state in sparse vector fields. [PR](https://github.com/apache/lucene/pull/17071)
-- **[OpenSearch](https://github.com/opensearch-project/OpenSearch)**: Fixed hybrid query scoring under explain, vector search and CJK text handling. [PR](https://github.com/opensearch-project/neural-search/pull/2104)
+- **[Apache Lucene](https://github.com/apache/lucene)**: Fixed shared iterator state in sparse vector fields.
+- **[OpenSearch](https://github.com/opensearch-project/OpenSearch)**: Fixed hybrid query scoring under explain, vector search and CJK text handling.
 
 ### 🧮 Numerical computing
 
-- **[JAX](https://github.com/jax-ml/jax)**: Improved float64 gamma accuracy by directly evaluating the Lanczos approximation. [PR](https://github.com/jax-ml/jax/pull/41731)
+- **[JAX](https://github.com/jax-ml/jax)**: Improved float64 gamma accuracy by directly evaluating the Lanczos approximation.
 - **TensorFlow, Keras & MLIR**: Fixed numerical accuracy and special-value handling across deep learning frameworks.
 
 ### 🗄️ Data systems
