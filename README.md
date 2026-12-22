@@ -21,7 +21,7 @@ I spend most of my open-source time making models run faster and search return t
 ### ⚡ LLM inference
 
 - 🍎 **[vllm-metal](https://github.com/vllm-project/vllm-metal)**: serving on Apple Silicon.
-- 🈶 **Speculative decoding for CJK**: an EAGLE-3 head for Qwen3-8B extended to Traditional Chinese ([model](https://huggingface.co/lik93/Qwen3-8B-eagle3-multilingual-zh-hant)), with an RFC in vLLM for training-language metadata.
+- 🈶 **Speculative decoding for CJK**: an EAGLE-3 head for Qwen3-8B extended to Traditional Chinese ([model](https://huggingface.co/lik93/Qwen3-8B-eagle3-multilingual-zh-hant)).
 
 ### 🔎 Search
 
