@@ -30,7 +30,7 @@ I spend most of my open-source time making models run faster and search return t
 
 ### 🧮 Framework numerics
 
-- 🔢 **[JAX](https://github.com/jax-ml/jax)**, **[TensorFlow](https://github.com/tensorflow/tensorflow)**, **[Keras](https://github.com/keras-team/keras)**, **[MLIR](https://github.com/llvm/llvm-project)**: accuracy and special-value fixes, such as float64 `gamma` (jax#41731) and complex eigenvalues under XLA (tf#130003).
+- 🔢 **[JAX](https://github.com/jax-ml/jax)**, **[TensorFlow](https://github.com/tensorflow/tensorflow)**, **[Keras](https://github.com/keras-team/keras)**, **[MLIR](https://github.com/llvm/llvm-project)**: accuracy and special-value fixes, such as float64 `gamma` (jax#41731) and complex eigenvalues under XLA.
 
 ### 🗄️ Data systems
 
