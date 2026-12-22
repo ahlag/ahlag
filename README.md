@@ -20,17 +20,17 @@ I spend most of my open-source time making models run faster and search return t
 
 ### ⚡ LLM inference
 
-- 🍎 **[vllm-metal](https://github.com/vllm-project/vllm-metal)**: serving on Apple Silicon.
+- 🍎 **[vllm-metal](https://github.com/vllm-project/vllm-metal)**: MoE execution on PyTorch MPS, then 31 to 75% faster Granite MoE decoding on Apple Silicon. [Backend](https://github.com/vllm-project/vllm-metal/pull/1660) · [Grouped GEMM](https://github.com/vllm-project/vllm-metal/pull/1665) · [GPU wait](https://github.com/vllm-project/vllm-metal/pull/1667)
 - 🈶 **Speculative decoding for CJK**: an EAGLE-3 head for Qwen3-8B extended to Traditional Chinese ([model](https://huggingface.co/lik93/Qwen3-8B-eagle3-multilingual-zh-hant)).
 
 ### 🔎 Search
 
 - 🧭 **[OpenSearch](https://github.com/opensearch-project/OpenSearch)**, **[neural-search](https://github.com/opensearch-project/neural-search)**, **[k-NN](https://github.com/opensearch-project/k-NN)**, **[ml-commons](https://github.com/opensearch-project/ml-commons)**: correctness fixes in hybrid query, vector search and CJK text handling.
-- 🪶 **[Lucene](https://github.com/apache/lucene)**: independent iterators for sparse `KnnVectorValues`.
+- 🪶 **[Lucene](https://github.com/apache/lucene)**: independent iterators for sparse `KnnVectorValues`. [Fix](https://github.com/apache/lucene/pull/17071)
 
 ### 🧮 Framework numerics
 
-- 🔢 **[JAX](https://github.com/jax-ml/jax)**, **[TensorFlow](https://github.com/tensorflow/tensorflow)**, **[Keras](https://github.com/keras-team/keras)**, **[MLIR](https://github.com/llvm/llvm-project)**: accuracy and special-value fixes, such as float64 `gamma` and complex eigenvalues under XLA.
+- 🔢 **[JAX](https://github.com/jax-ml/jax)**, **[TensorFlow](https://github.com/tensorflow/tensorflow)**, **[Keras](https://github.com/keras-team/keras)**, **[MLIR](https://github.com/llvm/llvm-project)**: accuracy and special-value fixes, such as [float64 `gamma`](https://github.com/jax-ml/jax/pull/41731) and [complex eigenvalues under XLA](https://github.com/tensorflow/tensorflow/pull/130003).
 
 ### 🗄️ Data systems
 
